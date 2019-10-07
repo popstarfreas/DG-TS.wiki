@@ -113,7 +113,7 @@ Heal through damage at the expense of suffering increasing debuffs
 
 ## Astral Projection
 ### Unlocked via
--
+Not yet available
 
 ### S S
 Leave your body and ignore enemies to travel around the map, use chests and revive others. Your body may still take damage and die. Using this again will return you to your body.
@@ -127,6 +127,13 @@ Get to round 12 without taking damage while using Coward.
 
 ### Passive
 Have a regen buff while close to enemies (requires line of sight). Regen buffs increase with the closer to enemies you are. When getting hurt, gain random debuffs.
+
+## Reverent
+### Unlocked via
+Not yet available
+
+### Passive
+Heals nearby allies that are not at full hp, increasing in heal rate while healing them. Each heal tick increases insanity, which will cause debuffs at certain stages and eventually will start damaging allies instead of healing them. Insanity drains when not healing anyone.
 
 ## Contractor (Unavailable)
 Spawns the Contractor. He will give out contracts that you can accept for a buy-in amount. If you complete the contract, you will be payed the reward. Contracts spawn special mobs that you must kill within a time limit to complete the contract.
