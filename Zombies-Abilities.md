@@ -6,6 +6,9 @@ Manual inputs rely on a combination of movement keys. The below assumes movement
 ## Suggesting
 If you have an ability idea that is different from the existing abilities, post it as a suggestion in the issues section: https://github.com/popstarfreas/DG-TS/issues.
 
+## Selecting an ability
+While in a lobby, you can select an ability using ``/ability <ability name>``. Typing ``/ability`` will show you all the abilities you have access to.
+
 ## Barrage
 ### S S
 Launches one homing rocket after the other while your character is slowed with debuffs
